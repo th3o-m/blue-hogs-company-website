@@ -17,7 +17,7 @@ In Vercel, import the GitHub repository and use the repository root as the proje
 - `src/decks.js` holds all book pages, email and telephone details.
 - `src/app.js` contains the landing page, navigation, photo gallery and reader. Each book page has a shareable URL fragment. Use the left and right arrow keys to turn pages and Escape to close.
 - `src/site.css` defines typography, spacing, colours, breakpoints and reduced motion support.
-- `public/images/` contains three generated editorial illustrations. The people and campus scenes are illustrative. The BH monogram in `public/mark.svg` is a proposed site mark.
+- `public/images/` contains three generated editorial illustrations. The people and campus scenes are illustrative. The supplied company artwork appears in the entrance animation. Its crowned hog emblem identifies the site in navigation, deck covers and the browser tab.
 - `index.html` includes page metadata, the initial loading state and contact details for visitors using a browser without JavaScript.
 
 ## Dependencies and credits

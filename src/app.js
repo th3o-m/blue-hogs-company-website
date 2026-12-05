@@ -17,7 +17,7 @@ function Icon({ name, size = 20 }) {
   return html`<svg width=${size} height=${size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d=${paths[name]} /></svg>`;
 }
 function Brand() {
-  return html`<a href="#home" className="brand" aria-label="Blue Hogs home"><img src="./public/mark.svg" alt="" width="40" height="40"/><span>Blue Hogs<span className="brand-period">.</span></span></a>`;
+  return html`<a href="#home" className="brand" aria-label="Blue Hogs home"><img src="./public/hog-icon.png" alt="" width="40" height="40"/><span>Blue Hogs<span className="brand-period">.</span></span></a>`;
 }
 function Header() {
   const [open, setOpen] = useState(false);
@@ -56,7 +56,7 @@ function Cover({ deck }) {
   const names = { profile: ['The company','profile.'], loans: ['The student','loan guide.'], planner: ['The semester','planner.'] };
   return html`<div className=${'cover ' + deck.theme} aria-hidden="true">
     ${deck.theme === 'loans' && html`<img src="./public/images/study.jpg" alt="" loading="lazy"/>`}
-    <span className="cover-brand">BH / Blue Hogs</span>
+    <span className="cover-brand"><img src="./public/hog-icon.png" width="24" height="24" alt=""/>Blue Hogs</span>
     <span className="cover-name">${names[deck.id][0]}<br/><i>${names[deck.id][1]}</i></span>
     <span className="cover-art"><b></b><b></b><b></b><b></b><b></b></span>
   </div>`;
